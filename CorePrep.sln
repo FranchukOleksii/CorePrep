@@ -4,12 +4,23 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 VisualStudioVersion = 17.14.36109.1 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorePrep.Web", "CorePrep.Web\CorePrep.Web.csproj", "{25F9289F-015F-45EF-ACB9-B70B13C42CE4}"
+	ProjectSection(ProjectDependencies) = postProject
+		{0D18F7DF-16EC-4187-920F-96D5E6EA8DC4} = {0D18F7DF-16EC-4187-920F-96D5E6EA8DC4}
+		{E022ABCC-65DD-4E26-93D3-5E13E3A927FB} = {E022ABCC-65DD-4E26-93D3-5E13E3A927FB}
+	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreProp.Application", "CoreProp.Application\CoreProp.Application.csproj", "{E022ABCC-65DD-4E26-93D3-5E13E3A927FB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorePrep.Application", "CorePrep.Application\CorePrep.Application.csproj", "{E022ABCC-65DD-4E26-93D3-5E13E3A927FB}"
+	ProjectSection(ProjectDependencies) = postProject
+		{6AA09E04-38AD-44B4-8D60-1934EC1DCB72} = {6AA09E04-38AD-44B4-8D60-1934EC1DCB72}
+	EndProjectSection
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreProp.Domain", "CoreProp.Domain\CoreProp.Domain.csproj", "{6AA09E04-38AD-44B4-8D60-1934EC1DCB72}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorePrep.Domain", "CorePrep.Domain\CorePrep.Domain.csproj", "{6AA09E04-38AD-44B4-8D60-1934EC1DCB72}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoreProp.Infrastructure", "CoreProp.Infrastructure\CoreProp.Infrastructure.csproj", "{0D18F7DF-16EC-4187-920F-96D5E6EA8DC4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CorePrep.Infrastructure", "CorePrep.Infrastructure\CorePrep.Infrastructure.csproj", "{0D18F7DF-16EC-4187-920F-96D5E6EA8DC4}"
+	ProjectSection(ProjectDependencies) = postProject
+		{6AA09E04-38AD-44B4-8D60-1934EC1DCB72} = {6AA09E04-38AD-44B4-8D60-1934EC1DCB72}
+		{E022ABCC-65DD-4E26-93D3-5E13E3A927FB} = {E022ABCC-65DD-4E26-93D3-5E13E3A927FB}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

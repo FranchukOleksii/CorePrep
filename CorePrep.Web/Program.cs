@@ -1,3 +1,6 @@
+using CorePrep.Infrastructure.Persistence;
+using Microsoft.EntityFrameworkCore;
+
 namespace CorePrep.Web
 {
     public class Program
@@ -8,6 +11,10 @@ namespace CorePrep.Web
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+
+            // EF core
+            builder.Services.AddDbContext<AppDbContext>(opt => 
+                opt.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
             var app = builder.Build();
 
@@ -25,6 +32,9 @@ namespace CorePrep.Web
             app.UseRouting();
 
             app.UseAuthorization();
+
+            // Health 
+            app.MapGet("/health", () => Results.Ok("OK"));
 
             app.MapControllerRoute(
                 name: "default",
